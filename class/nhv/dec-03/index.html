@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NHV · Thu Dec 3</title>
+<style>
+  :root {
+    --bg: #0f1115; --panel: #181b22; --ink: #f2f2f0; --muted: #a3a8b3;
+    --accent: #f0b429; --line: #2a2f3a; --btn: #23272f;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 20px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 28px 16px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 20px; }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: 15px; }
+  h1 { font-size: clamp(32px, 5vw, 56px); line-height: 1.08; margin: 6px 0 10px; }
+  h2 { font-size: clamp(24px, 3vw, 34px); margin: 48px 0 8px; }
+  .sub { color: var(--muted); margin: 0; font-size: 22px; }
+  a { color: var(--accent); }
+
+  .stage { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  .stage #yt { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .card-over { position: absolute; inset: 0; background: #0e0e12; display: flex; flex-direction: column;
+               justify-content: center; padding: 6% 8%; z-index: 2; }
+  .card-over[hidden] { display: none; }
+  .card-over .n { color: var(--accent); font-weight: 800; font-size: clamp(18px, 2.4vw, 30px); }
+  .card-over .t { font-weight: 800; font-size: clamp(26px, 4.2vw, 54px); line-height: 1.15; margin: 10px 0 14px; }
+  .card-over .s { color: var(--muted); font-size: clamp(14px, 1.6vw, 22px); }
+  .card-over button.go { align-self: flex-start; margin-top: 26px; background: var(--accent); color: #111; border: 0;
+               border-radius: 12px; padding: 14px 26px; font: 800 22px system-ui, sans-serif; cursor: pointer; }
+
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 0; font-size: 17px; }
+  .bar button { background: var(--btn); color: var(--ink); border: 1px solid var(--line); border-radius: 8px;
+                padding: 8px 14px; font: inherit; cursor: pointer; }
+  .bar button:hover { border-color: var(--accent); }
+  .bar .now { color: var(--muted); margin-left: auto; }
+
+  ol.segs { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 8px; }
+  ol.segs li { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px;
+               cursor: pointer; display: flex; gap: 12px; align-items: baseline; font-size: 19px; }
+  ol.segs li:hover { border-color: var(--accent); }
+  ol.segs li.on { border-color: var(--accent); background: #22201a; }
+  ol.segs .k { color: var(--accent); font-weight: 800; min-width: 1.6em; }
+  ol.segs .m { color: var(--muted); font-size: 15px; margin-left: auto; white-space: nowrap; }
+
+  .callout { background: var(--panel); border-left: 4px solid var(--accent); padding: 16px 18px; border-radius: 8px; font-size: 22px; }
+  ol.qs { padding-left: 1.4em; font-size: 23px; }
+  ol.qs li { margin: 0 0 16px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 14px; }
+  .cards article { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .cards .num { color: var(--accent); font-weight: 800; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; }
+  .cards h3 { margin: 4px 0 8px; font-size: 24px; line-height: 1.2; }
+  .cards p { margin: 0; font-size: 19px; }
+  .fine { color: var(--muted); font-size: 15px; margin-top: 12px; }
+  .note { color: var(--muted); font-size: 15px; margin-top: 40px; }
+  @media (max-width: 600px) { body { font-size: 18px; } ol.qs, .callout { font-size: 19px; } ol.segs li { font-size: 17px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="kicker">NHV · Nature and Human Values · Thu Dec 3</div>
+    <h1>Who gets paid: the idea or the thing?</h1>
+    <p class="sub">More on intellectual property: Disney and copyright, patent trolls, how China pays the maker, and the U.S. now trying to pull Chinese know-how in. Research paper due today, 5 p.m.</p>
+  </header>
+
+  <div class="stage">
+    <div id="yt"></div>
+    <div class="card-over" id="card">
+      <div class="n" id="cn">7 pieces · about 40 minutes</div>
+      <div class="t" id="ct">Who gets paid: the idea or the thing?</div>
+      <div class="s" id="cs">Piece 3 is a stop: the China cards below the player. Pause any time.</div>
+      <button class="go" id="go" type="button">▶ Play from the start</button>
+    </div>
+  </div>
+  <div class="bar">
+    <button type="button" id="prev">⏮ Previous</button>
+    <button type="button" id="next">Next ⏭</button>
+    <button type="button" id="restart">↺ Restart this piece</button>
+    <span class="now" id="now"></span>
+  </div>
+
+  <ol class="segs" id="segs"></ol>
+
+  <h2 id="china">China pays the maker</h2>
+  <div class="cards">
+    <article><div class="num">1 · A cheap patent just for products</div><h3>The &ldquo;utility model&rdquo;</h3>
+      <p>China has a second, cheaper patent that covers only a product&rsquo;s shape or structure, with a light check. In 2024 it granted about 2.0 million of them, against about 1.05 million regular patents. China files about 98% of the world&rsquo;s utility models. The U.S. has nothing like it.</p></article>
+    <article><div class="num">2 · Win, and you stop the copier</div><h3>The order, not the money</h3>
+      <p>Win a patent case in China and the court almost always orders the copier to stop (92 to 98% of wins). The money is small: a median of about $6,000 in 2014&ndash;16. An order to stop is only worth something if you make the product. In the U.S. it&rsquo;s the reverse: big jury money, and stop orders are rare for anyone who doesn&rsquo;t make the thing.</p></article>
+    <article><div class="num">3 · So trolls can&rsquo;t live there</div><h3>They troll in U.S. courts instead</h3>
+      <p>Companies that make nothing filed 56% of U.S. patent suits in the first half of 2025. In China that business barely exists. Chinese firms run it here: Chinese companies were parties to more than 1,200 new U.S. IP suits in 2024, and Huawei books over $630 million a year in patent licensing.</p></article>
+    <article><div class="num">4 · Use it or lose it, on paper</div><h3>A duty to make the thing</h3>
+      <p>Under China&rsquo;s patent law, if you sit on a patent for three years after it&rsquo;s granted without making it, the patent office can license it to someone who will. That power is almost never used, but it&rsquo;s on the books. The U.S. has had no duty to make anything since a 1908 Supreme Court case.</p></article>
+    <article><div class="num">5 · Pay the engineer by how much it gets made</div><h3>Rewarded for use</h3>
+      <p>Chinese law says the company owes the inventor pay once the invention is used, scaled to how widely it spreads. Beijing tracks how many patents actually go into production: 53.3% of company invention patents in 2024, up from 44.9% in 2020. U.S. federal law has no rule paying employee inventors.</p></article>
+    <article><div class="num">6 · The twist</div><h3>Now the U.S. wants the know-how</h3>
+      <p>Washington pushed China&rsquo;s law toward protecting ideas twice: in 1992 under a $1.5 billion sanctions threat, and in the 2020 trade deal. Now the flow runs the other way. Ford is licensing Chinese battery maker CATL&rsquo;s technology to build cells in Michigan.</p></article>
+  </div>
+  <p class="fine">Numbers: China&rsquo;s patent office (CNIPA) and WIPO, which republishes CNIPA&rsquo;s figures; studies of Chinese patent judgments, 2014&ndash;16; Unified Patents mid-year 2025 report (an anti-troll group, so it counts broadly); Huawei&rsquo;s own licensing figure; China Patent Law Arts. 15 and 53 (2020) and Implementing Regulations (2023).</p>
+
+  <h2>Questions</h2>
+  <ol class="qs">
+    <li>Mickey Mouse should have gone public decades ago. Who kept him private, and how?</li>
+    <li>In China, winning a patent case gets you an order to stop the copier, not much money. Who does that help?</li>
+    <li>Should you have to make something to keep your patent?</li>
+    <li>Ford is licensing Chinese battery tech to build in Michigan. Who is transferring technology to whom now?</li>
+    <li>Anthropic paid authors $1.5 billion. Did the authors win?</li>
+  </ol>
+<div class="callout">Does the law reward the idea, or the thing that gets made?</div>
+
+  <p class="note">Sources: <i>Adam Ruins Everything</i>, &ldquo;How Mickey Mouse Destroyed the Public Domain&rdquo; (truTV, 2015); <i>Last Week Tonight with John Oliver</i>, &ldquo;Patents&rdquo; (HBO, 2015); CNBC, &ldquo;China makes unprecedented moves on forced tech transfers&rdquo; (2019); CNBC, &ldquo;Ford announces $3.5 billion Michigan EV battery plant with Chinese partner CATL&rdquo; (2023); <i>The Wall Street Journal</i>, &ldquo;China&rsquo;s Massive EV Battery Industry: Can the U.S. Catch Up?&rdquo; (2023); NBC News, &ldquo;AI company Anthropic to pay $1.5 billion to settle author lawsuit&rdquo; (2025). Start and end times may be off by 10 to 15 seconds.</p>
+</main>
+<script>
+  function s(t) { var p = t.split(":").map(Number); return p.length === 3 ? p[0]*3600 + p[1]*60 + p[2] : p[0]*60 + p[1]; }
+  var SEGS = [
+    ["SiEXgpp37No", "0:00", "2:51", "How Mickey Mouse destroyed the public domain", "Adam Ruins Everything (truTV, 2015)"],
+    ["3bxcc3SM_KA", "0:00", "11:02", "Patents, and the trolls who live on them", "Last Week Tonight with John Oliver (HBO, 2015)"],
+    [null, "0:00", "0:00", "Your turn: China pays the maker", "The six cards are below the player. Press Next when you’re done."],
+    ["xDOHvy1cUzw", "0:00", "3:22", "The old story: China and forced tech transfer", "CNBC (2019)"],
+    ["F_HAtBccQbc", "0:00", "1:17", "The new story: Ford builds in Michigan on Chinese battery tech", "CNBC (2023)"],
+    ["v6Egb5pI9oU", "0:00", "7:50", "China’s battery industry: can the U.S. catch up?", "The Wall Street Journal (2023)"],
+    ["tVpIt0Q35uc", "0:00", "3:18", "Anthropic pays authors $1.5 billion", "NBC News (2025)"]
+  ].map(function (x) { return { id: x[0], a: s(x[1]), b: s(x[2]), from: x[1], to: x[2], title: x[3], src: x[4] }; });
+
+  var list = document.getElementById("segs"), card = document.getElementById("card");
+  SEGS.forEach(function (g, i) {
+    var li = document.createElement("li");
+    li.innerHTML = '<span class="k">' + (i + 1) + '</span><span>' + g.title + '</span><span class="m">' +
+      (g.id ? Math.max(1, Math.round((g.b - g.a) / 60)) + ' min · full' : 'you talk · ~10 min') + '</span>';
+    li.addEventListener("click", function () { cue(i); });
+    list.appendChild(li);
+  });
+
+  var player, cur = -1, timer = null;
+  function mark() {
+    [].forEach.call(list.children, function (li, i) { li.classList.toggle("on", i === cur); });
+    document.getElementById("now").textContent = cur >= 0 ? "Playing " + (cur + 1) + " of " + SEGS.length : "";
+  }
+  function showCard(i) {
+    var g = SEGS[i];
+    document.getElementById("cn").textContent = (i + 1) + " of " + SEGS.length;
+    document.getElementById("ct").textContent = g.title;
+    document.getElementById("cs").textContent = g.src;
+    document.getElementById("go").hidden = true;
+    card.hidden = false;
+  }
+  function play(i) {
+    card.hidden = true;
+    var g = SEGS[i];
+    player.loadVideoById({ videoId: g.id, startSeconds: g.a, endSeconds: g.b });
+  }
+  function cue(i) {
+    if (i < 0 || i >= SEGS.length || !player) return;
+    clearTimeout(timer); cur = i; mark();
+    if (player.pauseVideo) player.pauseVideo();
+    showCard(i);
+    if (!SEGS[i].id) { document.getElementById("china").scrollIntoView({ behavior: "smooth" }); return; }
+    timer = setTimeout(function () { play(i); }, 3500);
+  }
+  function finished() {
+    if (cur + 1 < SEGS.length) { cue(cur + 1); return; }
+    document.getElementById("cn").textContent = "That’s everything.";
+    document.getElementById("ct").textContent = "Does the law reward the idea, or the thing that gets made?";
+    document.getElementById("cs").textContent = "";
+    card.hidden = false;
+  }
+  window.onYouTubeIframeAPIReady = function () {
+    player = new YT.Player("yt", {
+      width: "100%", height: "100%",
+      host: "https://www.youtube-nocookie.com",
+      playerVars: { rel: 0, modestbranding: 1, playsinline: 1 },
+      events: { onStateChange: function (e) {
+        if (e.data !== YT.PlayerState.ENDED || cur < 0 || !card.hidden) return;
+        var g = SEGS[cur], t = player.getCurrentTime();
+        if (player.getVideoData().video_id === g.id && t >= g.b - 3) finished();
+      } }
+    });
+  };
+  document.getElementById("go").addEventListener("click", function () { cue(0); });
+  document.getElementById("next").addEventListener("click", function () { cue(cur + 1); });
+  document.getElementById("prev").addEventListener("click", function () { cue(Math.max(0, cur - 1)); });
+  document.getElementById("restart").addEventListener("click", function () { if (cur >= 0 && SEGS[cur].id) { clearTimeout(timer); card.hidden = true; play(cur); } });
+</script>
+<script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
