@@ -56,23 +56,36 @@
   .cards p { margin: 0; font-size: 19px; }
   .fine { color: var(--muted); font-size: 15px; margin-top: 12px; }
   .note { color: var(--muted); font-size: 15px; margin-top: 40px; }
-  @media (max-width: 600px) { body { font-size: 18px; } ol.qs, .callout { font-size: 19px; } ol.segs li { font-size: 17px; } }
+  .board { background: var(--panel); border: 2px solid var(--accent); border-radius: 16px; padding: 24px 28px; margin-top: 14px; }
+  .board .due { font-size: clamp(24px, 3.2vw, 38px); font-weight: 800; margin: 0 0 4px; }
+  .board .due span { color: var(--accent); }
+  .board .size { color: var(--muted); font-size: clamp(18px, 2vw, 24px); margin: 0 0 18px; }
+  .board ol.parts { padding-left: 1.3em; margin: 0; }
+  .board ol.parts > li { font-size: clamp(20px, 2.3vw, 28px); margin: 0 0 18px; }
+  .board ol.parts > li b { color: var(--accent); }
+  .board ol.parts p { margin: 4px 0 0; font-size: clamp(17px, 1.9vw, 22px); color: var(--ink); }
+  .board ul.six { margin: 6px 0 0; padding-left: 1.1em; font-size: clamp(16px, 1.8vw, 21px); color: var(--muted); columns: 2; column-gap: 28px; }
+  .board ul.six li { break-inside: avoid; margin-bottom: 4px; }
+  .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 14px; }
+  .rules div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 19px; }
+  .rules div b { color: var(--accent); display: block; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; margin-bottom: 4px; }
+  @media (max-width: 600px) { body { font-size: 18px; } ol.qs, .callout { font-size: 19px; } ol.segs li { font-size: 17px; } .board ul.six { columns: 1; } }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <div class="kicker">NHV · Nature and Human Values · Thu Dec 3</div>
+    <div class="kicker">NHV · Nature and Human Values · Thu Dec 3 · Last class</div>
     <h1>Who gets paid: the idea or the thing?</h1>
-    <p class="sub">More on intellectual property: Disney and copyright, patent trolls, how China pays the maker, and the U.S. now trying to pull Chinese know-how in. Research paper due today, 5 p.m.</p>
+    <p class="sub">The last of intellectual property: Disney and copyright, patent trolls, how China pays the maker, and the U.S. now trying to pull Chinese know-how in. Then your final portfolio. Research paper due today, 5 p.m.</p>
   </header>
 
   <div class="stage">
     <div id="yt"></div>
     <div class="card-over" id="card">
-      <div class="n" id="cn">7 pieces · about 40 minutes</div>
+      <div class="n" id="cn">7 pieces + 1 extra · about 45 minutes</div>
       <div class="t" id="ct">Who gets paid: the idea or the thing?</div>
-      <div class="s" id="cs">Piece 3 is a stop: the China cards below the player. Pause any time.</div>
+      <div class="s" id="cs">Pieces 3 and 7 are stops: the China cards, then the portfolio, below the player. Pause any time.</div>
       <button class="go" id="go" type="button">▶ Play from the start</button>
     </div>
   </div>
@@ -112,6 +125,43 @@
   </ol>
 <div class="callout">Does the law reward the idea, or the thing that gets made?</div>
 
+  <h2 id="portfolio">Your final portfolio</h2>
+  <div class="board">
+    <p class="due">Due <span>Friday, Dec. 11, 11:59 p.m.</span> · 200 points · no extensions</p>
+    <p class="size">About 8 new pages, plus your creative project. Four parts:</p>
+    <ol class="parts">
+      <li><b>Ethics Reflection</b>, 2&ndash;3 pages
+        <p>Pick ONE question. Answer it with class readings and lectures, and cite them.</p>
+        <ul class="six">
+          <li>A moral exemplar: who, and why?</li>
+          <li>What does it mean to be an ethical engineer?</li>
+          <li>The good, the true, and the beautiful in engineering and design</li>
+          <li>Environmental justice, with examples</li>
+          <li>Your own view of environmental ethics</li>
+          <li>The proverb about planting trees whose shade you&rsquo;ll never sit in</li>
+        </ul></li>
+      <li><b>Course reflection letter</b>, 2&ndash;3 pages
+        <p>Go back to your First Writing Reflection from August. What goals did you set? Did you make progress? Show it with examples from your own papers. Also: what habits work for you, what revision looked like, how you used AI.</p></li>
+      <li><b>Creative project + one paragraph</b>
+        <p>Any medium: zine, song, video, map, code, painting, podcast. Graded on effort and cleverness, not artistic skill. The paragraph says how it connects to class themes and what changes when your argument isn&rsquo;t an essay.</p></li>
+      <li><b>Outside event report</b>, 150&ndash;300 words
+        <p>Its own assignment in Canvas: 20 points, complete/incomplete, same deadline.</p></li>
+    </ol>
+  </div>
+  <div class="rules">
+    <div><b>AI</b>Fine for brainstorming. The writing has to be yours.</div>
+    <div><b>No class Tue Dec 8</b>Work on the portfolio at home. No presentations.</div>
+    <div><b>Questions</b>Send them through Canvas messages. Send them early, not the night it&rsquo;s due.</div>
+    <div><b>Help</b>Sample portfolios and creative projects are at the bottom of the Final Portfolio assignment. The ethics chart is on pp. 26&ndash;28 of your NHV Guide.</div>
+  </div>
+
+  <h2>Before you leave</h2>
+  <ol class="qs">
+    <li>Which of the six ethics questions are you picking?</li>
+    <li>What goal did you set for yourself in August?</li>
+    <li>What will your creative project be?</li>
+  </ol>
+
   <p class="note">Sources: <i>Adam Ruins Everything</i>, &ldquo;How Mickey Mouse Destroyed the Public Domain&rdquo; (truTV, 2015); <i>Last Week Tonight with John Oliver</i>, &ldquo;Patents&rdquo; (HBO, 2015); CNBC, &ldquo;China makes unprecedented moves on forced tech transfers&rdquo; (2019); CNBC, &ldquo;Ford announces $3.5 billion Michigan EV battery plant with Chinese partner CATL&rdquo; (2023); <i>The Wall Street Journal</i>, &ldquo;China&rsquo;s Massive EV Battery Industry: Can the U.S. Catch Up?&rdquo; (2023); NBC News, &ldquo;AI company Anthropic to pay $1.5 billion to settle author lawsuit&rdquo; (2025). Start and end times may be off by 10 to 15 seconds.</p>
 </main>
 <script>
@@ -119,12 +169,13 @@
   var SEGS = [
     ["SiEXgpp37No", "0:00", "2:51", "How Mickey Mouse destroyed the public domain", "Adam Ruins Everything (truTV, 2015)"],
     ["3bxcc3SM_KA", "0:00", "11:02", "Patents, and the trolls who live on them", "Last Week Tonight with John Oliver (HBO, 2015)"],
-    [null, "0:00", "0:00", "Your turn: China pays the maker", "The six cards are below the player. Press Next when you’re done."],
+    [null, "0:00", "0:00", "Your turn: China pays the maker", "The six cards are below the player. Press Next when you’re done.", "china"],
     ["xDOHvy1cUzw", "0:00", "3:22", "The old story: China and forced tech transfer", "CNBC (2019)"],
     ["F_HAtBccQbc", "0:00", "1:17", "The new story: Ford builds in Michigan on Chinese battery tech", "CNBC (2023)"],
-    ["v6Egb5pI9oU", "0:00", "7:50", "China’s battery industry: can the U.S. catch up?", "The Wall Street Journal (2023)"],
-    ["tVpIt0Q35uc", "0:00", "3:18", "Anthropic pays authors $1.5 billion", "NBC News (2025)"]
-  ].map(function (x) { return { id: x[0], a: s(x[1]), b: s(x[2]), from: x[1], to: x[2], title: x[3], src: x[4] }; });
+    ["tVpIt0Q35uc", "0:00", "3:18", "Anthropic pays authors $1.5 billion", "NBC News (2025)"],
+    [null, "0:00", "0:00", "Your final portfolio", "The primer is below the player. Due Friday, Dec. 11, 11:59 p.m.", "portfolio"],
+    ["v6Egb5pI9oU", "0:00", "7:50", "Extra, if there’s time: China’s battery industry, can the U.S. catch up?", "The Wall Street Journal (2023)"]
+  ].map(function (x) { return { id: x[0], a: s(x[1]), b: s(x[2]), from: x[1], to: x[2], title: x[3], src: x[4], anchor: x[5] }; });
 
   var list = document.getElementById("segs"), card = document.getElementById("card");
   SEGS.forEach(function (g, i) {
@@ -158,13 +209,13 @@
     clearTimeout(timer); cur = i; mark();
     if (player.pauseVideo) player.pauseVideo();
     showCard(i);
-    if (!SEGS[i].id) { document.getElementById("china").scrollIntoView({ behavior: "smooth" }); return; }
+    if (!SEGS[i].id) { document.getElementById(SEGS[i].anchor).scrollIntoView({ behavior: "smooth" }); return; }
     timer = setTimeout(function () { play(i); }, 3500);
   }
   function finished() {
     if (cur + 1 < SEGS.length) { cue(cur + 1); return; }
     document.getElementById("cn").textContent = "That’s everything.";
-    document.getElementById("ct").textContent = "Does the law reward the idea, or the thing that gets made?";
+    document.getElementById("ct").textContent = "Portfolio due Friday, Dec. 11, 11:59 p.m.";
     document.getElementById("cs").textContent = "";
     card.hidden = false;
   }
